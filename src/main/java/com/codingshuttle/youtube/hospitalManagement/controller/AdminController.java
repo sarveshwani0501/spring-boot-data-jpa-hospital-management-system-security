@@ -26,7 +26,7 @@ public class AdminController {
             @RequestParam(value = "size", defaultValue = "10") Integer pageSize
     ) {
 
-        User user = (User) SecurityContextHolder.getContext().getAuthentication().getPrincipal();
+       // User user = (User) SecurityContextHolder.getContext().getAuthentication().getPrincipal();
 
         return ResponseEntity.ok(patientService.getAllPatients(pageNumber, pageSize));
     }
